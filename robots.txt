@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blackpirat888.github.io/OnSitePair/sitemap.xml
