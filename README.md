@@ -1,5 +1,5 @@
 <div align="center">
-<img src="assets/icon-192.png" width="88" alt="OnSite Pair">
+<a href="https://blackpirat888.github.io/OnSitePair/"><img src="assets/icon-192.png" width="88" alt="OnSite Pair"></a>
 
 # OnSite Pair
 
@@ -7,7 +7,6 @@
 
 **Фото до и после · Согласованные доплаты · Подписанные акты**
 
-![Release](https://img.shields.io/badge/release-v1.0.0-E5C158?style=flat-square) ![Offline](https://img.shields.io/badge/offline-on_device-10B981?style=flat-square) ![Language](https://img.shields.io/badge/EN-RU-39414b?style=flat-square) ![Studio](https://img.shields.io/badge/Colibri-Labs-E5C158?style=flat-square)
 
 [Home](https://blackpirat888.github.io/OnSitePair/) · [Download](https://blackpirat888.github.io/OnSitePair/get/) · [4:5 tool](https://blackpirat888.github.io/OnSitePair/before-after/) · [Privacy](https://blackpirat888.github.io/OnSitePair/legal/#privacy) · [Terms](https://blackpirat888.github.io/OnSitePair/legal/#terms)
 
