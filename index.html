@@ -4,7 +4,35 @@
 @media(max-width:900px){nav{display:none}.grid,.three{grid-template-columns:1fr;gap:32px}section,.hero{padding:44px 0}.compare{max-width:620px;width:100%;margin:auto}.stage{padding:20px}.lead{font-size:17px}.row{gap:10px}.card{padding:22px}}
 @media(max-width:600px){.cards{grid-template-columns:1fr}.brand{font-size:17px}.seg button{padding:6px 10px}.btn,.upload{padding:12px 14px;font-size:14px}.hero .btn{flex-grow:1}.brand img{width:32px}h1{font-size:clamp(34px,10vw,47px)}}
 .grid>*,.cards>*{min-width:0}.compare canvas{height:100%}.preview{width:100%;height:auto}.compact{overflow-wrap:anywhere}.phone{overflow-wrap:anywhere}html[lang=ru] .hero h1{font-size:clamp(34px,4.4vw,64px)}@media(max-width:400px){.stage{padding:12px}.hero h1{overflow-wrap:anywhere}.row{flex-wrap:wrap}.upload{min-width:112px}}
-html[lang=en] span[lang=ru],html[lang=ru] span[lang=en]{display:none}</style></head>
+html[lang=en] span[lang=ru],html[lang=ru] span[lang=en]{display:none}</style>  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://blackpirat888.github.io/OnSitePair/#software",
+  "name": "OnSite Pair",
+  "url": "https://blackpirat888.github.io/OnSitePair/",
+  "description": "Create a before-and-after job PDF with an optional client signature offline. Two jobs are free.",
+  "applicationCategory": "BusinessApplication",
+  "inLanguage": [
+    "en",
+    "ru"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Colibri Labs",
+    "url": "https://blackpirat888.github.io/"
+  },
+  "operatingSystem": "Android, iOS",
+  "offers": {
+    "@type": "Offer",
+    "name": "Free starter",
+    "price": "0",
+    "priceCurrency": "USD",
+    "url": "https://blackpirat888.github.io/OnSitePair/"
+  }
+}
+</script>
+</head>
 <body data-en="OnSite Pair · Offline before & after reports" data-ru="OnSite Pair · Акты до и после офлайн"><header><a class="brand" href="index.html" data-link="index.html"><img alt="" width="39" src="assets/icon-192.png">OnSite Pair</a><nav><a href="#tour"><span lang="en">App tour</span><span lang="ru">Обзор</span></a><a href="#uses"><span lang="en">Industries</span><span lang="ru">Сферы</span></a><a href="#maker"><span lang="en">Photo tool</span><span lang="ru">Фото 4:5</span></a><a href="#pricing"><span lang="en">Pricing</span><span lang="ru">Тарифы</span></a><a href="#faq"><span lang="en">FAQ</span><span lang="ru">Вопросы</span></a></nav><div class="seg"><button data-lang="en">EN</button><button data-lang="ru">RU</button></div></header>
 <main><section class="grid hero"><div><div class="tag"><span lang="en">Offline job reports</span><span lang="ru">Акты без интернета</span></div>
 <h1><span lang="en">Show the work.<br><em>Get it signed.</em></span><span lang="ru">Покажите результат.<br><em>Подпишите акт.</em></span></h1>
@@ -157,4 +185,5 @@ on(el('save'),'click',()=>el('output')?.toBlob(blob=>{
  if(!blob){statusText(tr('Export failed','Ошибка экспорта'));return}
  let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='OnSite-Pair-1080x1350.jpg';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
 },'image/jpeg',.94))
-</script></body></html>
+</script><div style="text-align:center;padding:10px 16px 22px;font-size:13px;"><a href="./offline-job-sign-off/" style="color:inherit;opacity:0.8;">Field Checklist: Offline Job Sign-Off &amp; Scope Changes →</a></div>
+</body></html>
