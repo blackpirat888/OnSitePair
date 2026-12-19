@@ -1,12 +1,20 @@
-# OnSite Pair
+# OnSite Pair — Offline Contractor Before/After Photo Reports & Client PDF Sign-Off
 
-> Offline before/after job reports by Colibri Labs. Two jobs free, then $14.99 USD for Lifetime Pro. EN and RU.
+> Offline iOS & Android field-service photo proof and handover report app by Colibri Labs (https://blackpirat888.github.io/OnSitePair/). Aligns matching Before & After job photos with live camera Ghost Overlay (35%/60%) and ±2° Horizon Lock, tracks v1→v2 extra-work approvals, captures on-screen client finger signatures, and exports tamper-evident SHA-256 PDF acts locally on the phone. First 2 full jobs free (no watermark); Lifetime Pro one-time unlock $14.99 USD (no recurring subscription, no mandatory account). App UI languages: EN and RU.
 
-## Pages
-- [Home](https://blackpirat888.github.io/OnSitePair/)
-- [Download](https://blackpirat888.github.io/OnSitePair/get/)
-- [4:5 tool](https://blackpirat888.github.io/OnSitePair/before-after/)
-- [Privacy](https://blackpirat888.github.io/OnSitePair/legal/#privacy)
-- [Terms](https://blackpirat888.github.io/OnSitePair/legal/#terms)
+## Pages & Free Tools
+- [Product Landing & Comparison](https://blackpirat888.github.io/OnSitePair/)
+- [Download (Google Play & App Store)](https://blackpirat888.github.io/OnSitePair/get/)
+- [Free 4:5 Before/After JPEG Combiner (Zero EXIF/GPS)](https://blackpirat888.github.io/OnSitePair/before-after/)
+- [Free Printable 3-Zone Field Photo Checklists (A4 & Letter PDF — EN, ES, DE, RU)](https://blackpirat888.github.io/OnSitePair/photo-checklist/)
+- [Field Guide: Offline Job Sign-Off & Scope Changes](https://blackpirat888.github.io/OnSitePair/offline-job-sign-off/)
+- [Privacy Policy](https://blackpirat888.github.io/OnSitePair/legal/#privacy)
+- [Terms of Use](https://blackpirat888.github.io/OnSitePair/legal/#terms)
+
+## Direct Printable Blank Checklists (PDF)
+- English: [Letter](https://blackpirat888.github.io/OnSitePair/checklists/Photo-Check-EN-Letter.pdf) · [A4](https://blackpirat888.github.io/OnSitePair/checklists/Photo-Check-EN-A4.pdf)
+- Español: [Letter](https://blackpirat888.github.io/OnSitePair/checklists/Photo-Check-ES-Letter.pdf) · [A4](https://blackpirat888.github.io/OnSitePair/checklists/Photo-Check-ES-A4.pdf)
+- Русский: [A4](https://blackpirat888.github.io/OnSitePair/checklists/Photo-Check-RU-A4.pdf) · [Letter](https://blackpirat888.github.io/OnSitePair/checklists/Photo-Check-RU-Letter.pdf)
+- Deutsch: [A4](https://blackpirat888.github.io/OnSitePair/checklists/Photo-Check-DE-A4.pdf) · [Letter](https://blackpirat888.github.io/OnSitePair/checklists/Photo-Check-DE-Letter.pdf)
 
 Support: blackpirat888@gmail.com

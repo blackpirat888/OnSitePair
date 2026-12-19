@@ -8,9 +8,9 @@
 **Фото до и после · Согласованные доплаты · Подписанные акты**
 
 
-[Home](https://blackpirat888.github.io/OnSitePair/) · [Download](https://blackpirat888.github.io/OnSitePair/get/) · [4:5 tool](https://blackpirat888.github.io/OnSitePair/before-after/) · [Privacy](https://blackpirat888.github.io/OnSitePair/legal/#privacy) · [Terms](https://blackpirat888.github.io/OnSitePair/legal/#terms)
+[Home](https://blackpirat888.github.io/OnSitePair/) · [Download](https://blackpirat888.github.io/OnSitePair/get/) · [4:5 tool](https://blackpirat888.github.io/OnSitePair/before-after/) · [PDF checklists](https://blackpirat888.github.io/OnSitePair/photo-checklist/) · [Privacy](https://blackpirat888.github.io/OnSitePair/legal/#privacy) · [Terms](https://blackpirat888.github.io/OnSitePair/legal/#terms)
 
-[Главная](https://blackpirat888.github.io/OnSitePair/?lang=ru) · [Скачать](https://blackpirat888.github.io/OnSitePair/get/?lang=ru) · [Фото 4:5](https://blackpirat888.github.io/OnSitePair/before-after/?lang=ru) · [Конфиденциальность](https://blackpirat888.github.io/OnSitePair/legal/#privacy-ru) · [Условия](https://blackpirat888.github.io/OnSitePair/legal/#terms-ru)
+[Главная](https://blackpirat888.github.io/OnSitePair/?lang=ru) · [Скачать](https://blackpirat888.github.io/OnSitePair/get/?lang=ru) · [Фото 4:5](https://blackpirat888.github.io/OnSitePair/before-after/?lang=ru) · [PDF-бланки](https://blackpirat888.github.io/OnSitePair/#checklists) · [Конфиденциальность](https://blackpirat888.github.io/OnSitePair/legal/#privacy-ru) · [Условия](https://blackpirat888.github.io/OnSitePair/legal/#terms-ru)
 </div>
 
 Match the original angle, show the customer what changed and issue a report before you leave. No account, ads or subscription.
