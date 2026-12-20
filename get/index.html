@@ -7,9 +7,9 @@
 html[lang=en] span[lang=ru],html[lang=ru] span[lang=en]{display:none}</style></head>
 <body data-en="Get OnSite Pair" data-ru="Скачать OnSite Pair"><header><a class="brand" href="../index.html" data-link="../index.html"><img alt="" width="39" src="../assets/icon-192.png">OnSite Pair</a><div class="seg"><button data-lang="en">EN</button><button data-lang="ru">RU</button></div></header>
 <main><section class="compact" style="margin:auto"><div class="tag">Colibri Labs · v1.0</div><h1><span lang="en">Get OnSite Pair</span><span lang="ru">Скачать OnSite Pair</span></h1><p><span lang="en">Try two full jobs free. No account, timer or watermark.</span><span lang="ru">Два полных заказа бесплатно. Без аккаунта, таймера и водяных знаков.</span></p>
-<a class="btn primary" id="android" href="https://play.google.com/store/apps/details?id=app.colibrilabs.onsitepair">Google Play ↗</a>
-<a class="muted" style="display:block" id="ios"><span lang="en">App Store · Awaiting publication</span><span lang="ru">App Store · Ожидает публикации</span></a>
-<a class="btn" data-link="../before-after/index.html" data-hash="" href="../before-after/index.html"><span lang="en">Make a 4:5 photo online or offline →</span><span lang="ru">Собрать фото 4:5 в браузере →</span></a></section></main><footer><a href="https://blackpirat888.github.io/">© Colibri Labs</a><a class="" data-link="../legal/index.html" data-hash="privacy" href="../legal/index.html#privacy"><span lang="en">Privacy</span><span lang="ru">Конфиденциальность</span></a><a class="" data-link="../legal/index.html" data-hash="terms" href="../legal/index.html#terms"><span lang="en">Terms</span><span lang="ru">Условия</span></a><a href="mailto:blackpirat888@gmail.com">blackpirat888@gmail.com</a></footer>
+<a class="muted" style="display:block" id="ios"><span lang="en">App Store · In Review (Coming soon)</span><span lang="ru">App Store · На проверке (скоро выход)</span></a>
+<a class="muted" style="display:block" id="android"><span lang="en">Google Play · Closed Beta (14-day test)</span><span lang="ru">Google Play · Закрытый тест (скоро релиз)</span></a>
+<a class="btn primary" id="webtool" data-link="../before-after/index.html" data-hash="" href="../before-after/index.html"><span lang="en">Make a 4:5 photo in browser (Free) →</span><span lang="ru">Собрать фото 4:5 в браузере (Бесплатно) →</span></a></section></main><footer><a href="https://blackpirat888.github.io/"><span lang="en">© Colibri Labs · All Apps ↗</span><span lang="ru">© Colibri Labs · Все приложения ↗</span></a><a class="" data-link="../legal/index.html" data-hash="privacy" href="../legal/index.html#privacy"><span lang="en">Privacy</span><span lang="ru">Конфиденциальность</span></a><a class="" data-link="../legal/index.html" data-hash="terms" href="../legal/index.html#terms"><span lang="en">Terms</span><span lang="ru">Условия</span></a><a href="mailto:blackpirat888@gmail.com">blackpirat888@gmail.com</a></footer>
 <script>const el=id=>document.getElementById(id),all=s=>document.querySelectorAll(s)
 function on(node,type,fn){if(node)node.addEventListener(type,fn)}
 const params=new URLSearchParams(location.search)
@@ -53,16 +53,21 @@ function renderPhoneStep(){
 }
 function stores(){
  const android=el('android');if(!android)return
- const iosAppId=''
- const ios=el('ios'),ct=params.get('ct')||params.get('utm_campaign')||''
- const url=new URL('https://play.google.com/store/apps/details?id=app.colibrilabs.onsitepair')
- url.searchParams.set('hl',lang)
- if(ct){const ref=new URLSearchParams({utm_campaign:params.get('utm_campaign')||ct});if(params.get('ct'))ref.set('ct',params.get('ct'));url.searchParams.set('referrer',ref)}
- android.href=url.href
+ const iosAppId=''      // Paste digits once App Store approves OnSite Pair
+ const androidLive=false // Flip to true once Google Play Production is open
+ const ios=el('ios'),webtool=el('webtool'),ct=params.get('ct')||params.get('utm_campaign')||''
  const apple=/iPhone|iPad|iPod/.test(navigator.userAgent)||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1)
+ if(androidLive){
+  const url=new URL('https://play.google.com/store/apps/details?id=app.colibrilabs.onsitepair')
+  url.searchParams.set('hl',lang)
+  if(ct){const ref=new URLSearchParams({utm_campaign:params.get('utm_campaign')||ct});if(params.get('ct'))ref.set('ct',params.get('ct'));url.searchParams.set('referrer',ref)}
+  android.className='btn primary';android.textContent='Google Play ↗';android.href=url.href
+  if(webtool)webtool.classList.remove('primary')
+ }
  if(ios&&/^\d+$/.test(iosAppId)){
- ios.className='btn';ios.textContent='App Store ↗';ios.href='https://apps.apple.com/app/id'+iosAppId+(ct?'?ct='+encodeURIComponent(ct)+'&mt=8':'')
- if(apple){android.before(ios);android.classList.remove('primary');ios.classList.add('primary')}
+  ios.className='btn';ios.textContent='App Store ↗';ios.href='https://apps.apple.com/app/id'+iosAppId+(ct?'?ct='+encodeURIComponent(ct)+'&mt=8':'')
+  if(webtool)webtool.classList.remove('primary')
+  if(apple||!androidLive){android.before(ios);android.classList.remove('primary');ios.classList.add('primary')}
  }else if(ios&&apple)android.before(ios)
 }
 function paint(){
