@@ -1,85 +1,66 @@
-<div align="center">
-<a href="https://blackpirat888.github.io/OnSitePair/"><img src="assets/icon-192.png" width="88" alt="OnSite Pair"></a>
+# ✦ OnSite Pair — Before/After Photo Proof, Approved Extras & Signed PDF
 
-# OnSite Pair
+**Ghost-Overlay Angle Match · `±2°` Horizon Lock · Pre-Existing Damage Tags · In-Field Extra Approval & On-Glass Signature PDF**  
+*100% Offline-First · Zero Sign-Up · Zero Cloud Uploads · 2 Full Jobs Free, `$14.99` Lifetime Pro · Engineered by Colibri Labs*
 
-**Before & after photos · Approved extras · Signed PDFs**
+<p align="center">
+  <a href="https://blackpirat888.github.io/OnSitePair/">
+    <img src="./assets/og-cover.png" alt="OnSite Pair — Before & After Photo Proof and Signed PDF Job Reports" width="100%" />
+  </a>
+</p>
 
-**Фото до и после · Согласованные доплаты · Подписанные акты**
-
-
-[Home](https://blackpirat888.github.io/OnSitePair/) · [Download](https://blackpirat888.github.io/OnSitePair/get/) · [4:5 tool](https://blackpirat888.github.io/OnSitePair/before-after/) · [PDF checklists](https://blackpirat888.github.io/OnSitePair/photo-checklist/) · [Privacy](https://blackpirat888.github.io/OnSitePair/legal/#privacy) · [Terms](https://blackpirat888.github.io/OnSitePair/legal/#terms)
-
-[Главная](https://blackpirat888.github.io/OnSitePair/?lang=ru) · [Скачать](https://blackpirat888.github.io/OnSitePair/get/?lang=ru) · [Фото 4:5](https://blackpirat888.github.io/OnSitePair/before-after/?lang=ru) · [PDF-бланки](https://blackpirat888.github.io/OnSitePair/#checklists) · [Конфиденциальность](https://blackpirat888.github.io/OnSitePair/legal/#privacy-ru) · [Условия](https://blackpirat888.github.io/OnSitePair/legal/#terms-ru)
-</div>
-
-Match the original angle, show the customer what changed and issue a report before you leave. No account, ads or subscription.
-
-Повторите ракурс, покажите клиенту результат и выдайте акт на месте. Без аккаунта, рекламы и подписки.
-
-## Where it fits · Сферы применения
-
-| Service · Сфера | 14 presets | 14 готовых зон |
-|---|---|---|
-| **Home, Renovation & Trades**<br>Дом, ремонт и монтаж | Wall / Finish · Electrical Panel · Plumbing · Kitchen / Bath · Window / Door · Exterior / Roof | Стена / Отделка · Электрощит · Сантехника · Кухня / Ванная · Окно / Дверь · Фасад / Крыша |
-| **Auto Repair & Detailing**<br>Автосервис и детейлинг | Auto / Body · Car Interior · Engine / Unit · Wheel / Suspension | Авто / Кузов · Салон авто · Двигатель / Узел · Колесо / Подвеска |
-| **PC, Mobile & Appliance Service**<br>Ремонт ПК, смартфонов и техники | PC / Laptop · Board / Cleaning · Phone / Screen · Appliance | ПК / Ноутбук · Плата / Чистка · Смартфон / Экран · Бытовая техника |
-
-Tap [+] to add any photo point. Choose a photo report without prices, USD, EUR, GBP, CAD, AUD, RUB, KZT or a custom currency of up to six characters.
-
-Нажмите [+], чтобы добавить свою зону. Выберите «Без цен / Фотоотчёт», USD, EUR, GBP, CAD, AUD, RUB, KZT или свою валюту до 6 символов.
-
-## Four screens · Четыре экрана
-
-### 01　Jobs · Заказы
-
-Choose EN or RU and a light or dark theme. Switch languages offline in one tap. The counter starts at 2 of 2 free. Repeat Visit copies the route for a returning customer.
-
-Выберите EN или RU и светлую или тёмную тему. Язык меняется в одно касание офлайн. Счётчик покажет «2 из 2 бесплатно». «Повторный визит» скопирует маршрут для постоянного клиента.
-
-### 02　Guided Camera · Камера
-
-Capture 1. Before, mark Pre-Existing Damage, then pause or take 2. After immediately. Match the angle with Ghost Overlay (0 / 35 / 60%) and Horizon Lock (±2°). Switch lenses or import from your gallery.
-
-Снимите «1. Фото ДО», отметьте «Уже было до работ». Закройте камеру на время работы или снимите «2. Фото ПОСЛЕ» сразу. Совместите кадры с помощью «Призрака» (0 / 35 / 60%) и «Горизонта-замка» (±2°). Можно сменить объектив или выбрать фото из Галереи.
-
-### 03　Handover & Sign-Off · Сдача заказа
-
-Slide between views. Line items use integer units. Extras in v2 stay out of the total until the client signs on screen or replies with the revision code, such as K7F-01-v2, in a messenger.
-
-Сравните кадры шторкой. Суммы хранятся в целых единицах. При переходе v1 → v2 доплаты войдут в итог только после подписи на экране или ответа клиента кодом ревизии в мессенджере, например K7F-01-v2.
-
-### 04　PDF & gallery · PDF и Галерея
-
-Job Summary lists the job, client, address, provider, photo pairs, total and status, with a vector signature or an unsigned note. An external SHA-256 identifies the issued file. Save a 4:5 image in one tap or share without EXIF, GPS, names, address or prices.
-
-В сводке видны заказ, клиент, адрес, исполнитель, число пар, итог и статус, векторная подпись или строка об отсутствии подписи. Внешний SHA-256 относится к выпущенному файлу. В одно касание сохраните фото 4:5 или отправьте без EXIF, GPS, имени, адреса и цен.
-
-## Privacy by design · Приватность
-
-| Layer | English | Русский |
-|---|---|---|
-| SQLite + AtomicPhotoStore | Local job records and photos. No studio cloud sync. | Заказы и фото остаются на устройстве. Облака студии нет. |
-| SHA-256 | Keep the external hash separately. Switching language never rebuilds an issued PDF. A hash cannot prove identity. | Храните внешний хеш отдельно. Смена языка не пересобирает PDF. Хеш не удостоверяет личность. |
-| Zero-EXIF 4:5 | 1080 × 1350, stacked or side by side. Check visible details before posting. | 1080 × 1350, рядом или одна над другой. Проверяйте детали в кадре. |
-| Android | `allowBackup="false"` · `RECORD_AUDIO` disabled | Облачный автобэкап выключен, запись звука отключена. |
-| iOS | Job data excluded from iCloud Backup. | Данные заказов исключены из iCloud Backup. |
-
-Export important PDFs separately. Restoring Pro restores access only. Shared copies follow the destination app’s rules.
-
-Храните копии важных актов отдельно. Восстановление Pro возвращает только доступ. Отправленные копии обрабатываются по правилам выбранного сервиса.
-
-## Pricing · Тарифы
-
-| Plan | USD | English | Русский |
-|---|---|---|---|
-| Free Starter | $0 | Two full jobs with all features. No timer or watermark. Delete a draft before issuing its first PDF to free a slot. View the archive and resend issued PDFs for free, always. | Два полных заказа со всеми функциями. Без таймера и водяных знаков. Удалите черновик до выпуска первого PDF, чтобы вернуть слот. Просмотр архива и повторная отправка готовых PDF всегда бесплатны. |
-| Lifetime Pro | $14.99 | One-time purchase. Unlimited jobs, zones, repeat visits and PDF revisions. No subscription or app account. | Разовая покупка навсегда. Безлимитные заказы, зоны, повторные визиты и ревизии PDF. Без подписок и аккаунта в приложении. |
-
-Google Play or the App Store shows the final local price and taxes before purchase. Точную цену в местной валюте и налоги покажет Google Play или App Store перед покупкой.
-
-`app.colibrilabs.onsitepair` · `onsitepair_lifetime_pro`
+<p>
+  <a href="https://blackpirat888.github.io/OnSitePair/"><img src="https://img.shields.io/badge/PROJECT_SITE-ONSITE_PAIR-E5C158?style=for-the-badge&labelColor=111615" alt="OnSite Pair Official Page" /></a>
+  <a href="https://blackpirat888.github.io/OnSitePair/before-after/"><img src="https://img.shields.io/badge/BROWSER_TOOL-FREE_4:5_COMBINER_($0)-10B981?style=for-the-badge&labelColor=111615" alt="Free 4:5 Before/After Photo Tool" /></a>
+  <a href="https://blackpirat888.github.io/OnSitePair/get/"><img src="https://img.shields.io/badge/APP_STORE_%26_PLAY-RELEASE_STATUS-52A89E?style=for-the-badge&labelColor=111615" alt="iOS & Android Release Status" /></a>
+  <a href="https://blackpirat888.github.io/OnSitePair/legal/"><img src="https://img.shields.io/badge/LEGAL-PRIVACY_%26_TERMS-243D33?style=for-the-badge&labelColor=111615" alt="Privacy Policy & Terms" /></a>
+</p>
 
 ---
 
-**[Colibri Labs](https://blackpirat888.github.io/)** · Republic of Kazakhstan / Республика Казахстан · [blackpirat888@gmail.com](mailto:blackpirat888@gmail.com)
+### Ecosystem & Store Links
+
+| Product | Platform | Status | Direct Link |
+| :--- | :--- | :--- | :--- |
+| **OnSite Pair Mobile App** *(iOS & Android)* | iPhone, iPad & Android (`app.colibrilabs.onsitepair`) | 🟡 **iOS In Review · Android Closed Beta** | [Release Status (`/OnSitePair/get/`)](https://blackpirat888.github.io/OnSitePair/get/) |
+| **Zero-EXIF `4:5` Before/After Combiner** | Desktop & Mobile Browser (`EN` / `RU`) | 🟢 **Live (`$0` Free)** | [https://blackpirat888.github.io/OnSitePair/before-after/](https://blackpirat888.github.io/OnSitePair/before-after/) |
+| **8 Printable Field Photo Checklists** | Browser & Printable A4/Letter (`EN`/`RU`/`DE`/`ES`) | 🟢 **Live (`$0` Free)** | [https://blackpirat888.github.io/OnSitePair/photo-checklist/](https://blackpirat888.github.io/OnSitePair/photo-checklist/) |
+| **Offline Job Sign-Off Guide** | Field Workflow Reference (`EN` / `RU`) | 🟢 **Live (`$0` Free)** | [https://blackpirat888.github.io/OnSitePair/offline-job-sign-off/](https://blackpirat888.github.io/OnSitePair/offline-job-sign-off/) |
+| **Official Legal Page** | Privacy Policy & Terms (`EN` / `RU`) | 🟢 **Live** | [https://blackpirat888.github.io/OnSitePair/legal/](https://blackpirat888.github.io/OnSitePair/legal/) |
+
+---
+
+### What OnSite Pair Solves for Contractors, Auto Detailers, PDR & Tech Repair
+
+| Module | Core Capability | Physical & Technical Precision |
+| :--- | :--- | :--- |
+| **1. Guided Ghost Camera & `±2°` Lock** | Capture indisputable `After` photos from the exact same angle and distance as `Before` — days or weeks later. | Semi-transparent **Ghost Overlay (`0–70%`)** of the `Before` frame + live accelerometer **`±2°` Horizon Lock** and disabled microphone (`still-photo only`). |
+| **2. Pre-Existing Damage & 14 Zone Presets** | Document scratches, dents, cracked tiles, or broken seals *before* touching the job across Home, Auto/Detailing, and PC/Phone repair. | **14 structured inspection presets** flag `Pre-Existing Damage` directly on the `Before` record so a `$300` scratch is never blamed on your work. |
+| **3. Change-Order Extras & Price Rollup** | Add discovered extra work (`+$45 Glass / Part / Polish`) on site and get clear client approval before proceeding. | Tracks base estimate vs. approved extras with revision codes (`K7F-01-v2`) and calculates the exact approved total automatically. |
+| **4. On-Glass Client Signature & SHA-256 PDF** | Hand the phone to the client for a finger signature on glass and share a clean 1-page PDF handover report via WhatsApp, Telegram, or email. | Embeds a local **`SHA-256` file integrity digest** on the generated PDF act so any post-handover byte alteration is immediately detectable. |
+| **5. Zero-EXIF `4:5` Portfolio Export** | Export crisp side-by-side or stacked `1080 × 1350` (`4:5`) Before/After JPEGs for social proof without leaking client home addresses. | Re-encodes pixels cleanly onto a fresh canvas, **stripping 100% of GPS coordinates, camera serials, and EXIF metadata**. |
+
+---
+
+### Privacy, Offline Architecture & Русская справка
+
+- **100% Offline in Basements, Garages & Parking Structures:** No cloud subscription (unlike `$63–$79/mo` team SaaS tools), no user account, no third-party ad SDKs, and no background uploads.
+- **По-русски:** **OnSite Pair** защищает мастеров ремонта, автодетейлинга, PDR и сервисных инженеров от споров *«этой царапины тут не было»* и неоплаченных допработ. Полупрозрачный призрак фото «До», замок горизонта `±2°`, строка согласования доплат, подпись клиента пальцем на экране и готовый PDF-акт с хешем целостности `SHA-256` + экспорт фото `4:5` без GPS-координат клиента. **2 полных заказа бесплатно**, далее разовая покупка Lifetime Pro (`$14.99`) навсегда.
+
+<details>
+<summary><kbd>🔒 &nbsp; Privacy Policy & Terms Summary — OnSite Pair (EN / RU)</kbd></summary>
+
+- **Full Canonical Legal Text (EN / RU):** [https://blackpirat888.github.io/OnSitePair/legal/](https://blackpirat888.github.io/OnSitePair/legal/)
+- **Data Collected by Developer:** None. Job records, client signatures, and photos are stored locally on your device until you explicitly share a PDF or 4:5 image via your system share sheet.
+- **Integrity Hash Notice:** The `SHA-256` digest verifies byte integrity of the exported PDF file; it does not constitute a government-issued qualified electronic signature (QES) or remote server timestamp.
+
+</details>
+
+---
+
+### Support & Colibri Labs Ecosystem
+
+- **Colibri Labs Studio Hub (All Apps ↗):** [https://blackpirat888.github.io/](https://blackpirat888.github.io/)
+- **Developer Support:** [blackpirat888@gmail.com](mailto:blackpirat888@gmail.com)
+
+© 2026–2027 **Colibri Labs**. All rights reserved.
