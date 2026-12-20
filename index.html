@@ -4,7 +4,53 @@
 @media(max-width:900px){nav{display:none}.grid,.three{grid-template-columns:1fr;gap:32px}section,.hero{padding:44px 0}.compare{max-width:620px;width:100%;margin:auto}.stage{padding:20px}.lead{font-size:17px}.row{gap:10px}.card{padding:22px}}
 @media(max-width:600px){.cards{grid-template-columns:1fr}.brand{font-size:17px}.seg button{padding:6px 10px}.btn,.upload{padding:12px 14px;font-size:14px}.hero .btn{flex-grow:1}.brand img{width:32px}h1{font-size:clamp(34px,10vw,47px)}}
 .grid>*,.cards>*{min-width:0}.compare canvas{height:100%}.preview{width:100%;height:auto}.compact{overflow-wrap:anywhere}.phone{overflow-wrap:anywhere}html[lang=ru] .hero h1{font-size:clamp(34px,4.4vw,64px)}@media(max-width:400px){.stage{padding:12px}.hero h1{overflow-wrap:anywhere}.row{flex-wrap:wrap}.upload{min-width:112px}}
-html[lang=en] span[lang=ru],html[lang=ru] span[lang=en]{display:none}.four{grid-template-columns:repeat(4,1fr)}.pdf-btns{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}.pdf-btns .btn{flex:1;padding:10px 12px;font-size:14px;min-width:105px}.cmp-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:#13171f}.cmp{width:100%;border-collapse:collapse;font-size:15px;text-align:left}.cmp th,.cmp td{padding:15px 18px;border-bottom:1px solid var(--line);vertical-align:top}.cmp tr:last-child td{border-bottom:0}.cmp th{color:white;font-weight:700;background:#171c26}.cmp td:nth-child(2),.cmp th:nth-child(2){color:#f7f6f1;background:#1a1d17}.fact-box{margin-top:22px;padding:14px 16px;border-left:3px solid var(--gold);background:#13171f;border-radius:0 12px 12px 0;font-size:14px;color:#cdd4df}@media(max-width:960px){.four{grid-template-columns:1fr 1fr}}@media(max-width:560px){.four{grid-template-columns:1fr}}</style>  <script type="application/ld+json">
+html[lang=en] span[lang=ru],html[lang=ru] span[lang=en]{display:none}.four{grid-template-columns:repeat(4,1fr)}.pdf-btns{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}.pdf-btns .btn{flex:1;padding:10px 12px;font-size:14px;min-width:105px}.cmp-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:#13171f}.cmp{width:100%;border-collapse:collapse;font-size:15px;text-align:left}.cmp th,.cmp td{padding:15px 18px;border-bottom:1px solid var(--line);vertical-align:top}.cmp tr:last-child td{border-bottom:0}.cmp th{color:white;font-weight:700;background:#171c26}.cmp td:nth-child(2),.cmp th:nth-child(2){color:#f7f6f1;background:#1a1d17}.fact-box{margin-top:22px;padding:14px 16px;border-left:3px solid var(--gold);background:#13171f;border-radius:0 12px 12px 0;font-size:14px;color:#cdd4df}@media(max-width:960px){.four{grid-template-columns:1fr 1fr}}@media(max-width:560px){.four{grid-template-columns:1fr}}
+html[lang="ru"] .cl-en, html:not([lang="ru"]) .cl-ru, body.lang-ru .cl-en { display: none !important; }
+body.lang-ru .cl-ru { display: inline !important; }
+body.lang-ru div.cl-ru, body.lang-ru span.cl-ru-blk { display: block !important; }
+.cl-hub-pill {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 5px 12px; border-radius: 999px;
+  font-size: 12.5px; font-weight: 750; text-decoration: none !important;
+  color: #f5c76b; background: rgba(245, 199, 107, 0.1);
+  border: 1px solid rgba(245, 199, 107, 0.34); transition: 0.15s ease; white-space: nowrap;
+}
+.cl-hub-pill:hover { background: rgba(245, 199, 107, 0.2); border-color: #f5c76b; }
+.cl-eco {
+  margin: 28px 0 18px; padding: 20px; border-radius: 18px;
+  background: linear-gradient(145deg, rgba(17, 27, 34, 0.95), rgba(10, 16, 20, 0.97));
+  border: 1px solid rgba(245, 199, 107, 0.28); color: #f4faf7; text-align: left;
+}
+.cl-eco-top {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; flex-wrap: wrap; margin-bottom: 14px;
+}
+.cl-eco-kicker {
+  font-size: 11.5px; font-weight: 800; letter-spacing: 0.08em;
+  text-transform: uppercase; color: #6ee7b7; display: block; margin-bottom: 3px;
+}
+.cl-eco-title { margin: 0 !important; font-size: 18.5px !important; line-height: 1.25 !important; color: #ffffff !important; }
+.cl-eco-cta {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 9px 15px; border-radius: 11px; font-size: 13.5px; font-weight: 750;
+  text-decoration: none !important; color: #102124 !important;
+  background: linear-gradient(120deg, #fff3c4, #f5c76b 68%, #d4a13e);
+  white-space: nowrap; transition: 0.15s ease;
+}
+.cl-eco-cta:hover { filter: brightness(1.07); }
+.cl-eco-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 11px; }
+.cl-eco-card {
+  display: flex; flex-direction: column; justify-content: space-between;
+  padding: 13px 14px; border-radius: 13px; text-decoration: none !important;
+  background: rgba(255, 255, 255, 0.035); border: 1px solid rgba(110, 231, 183, 0.18);
+  color: #f4faf7; transition: 0.15s ease;
+}
+.cl-eco-card:hover { border-color: #f5c76b; transform: translateY(-2px); }
+.cl-eco-card strong { font-size: 14.5px; color: #f5c76b; display: block; margin-bottom: 4px; }
+.cl-eco-card span { font-size: 12.8px; line-height: 1.42; color: #bdd2cc; }
+.cl-eco-tag { margin-top: 9px; font-size: 11.5px; font-weight: 750; color: #6ee7b7; display: inline-block; }
+@media (max-width: 720px) { .cl-eco-grid { grid-template-columns: 1fr; } }
+</style>  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -33,7 +79,7 @@ html[lang=en] span[lang=ru],html[lang=ru] span[lang=en]{display:none}.four{grid-
 }
 </script>
 </head>
-<body data-en="OnSite Pair · Offline before & after reports" data-ru="OnSite Pair · Акты до и после офлайн"><header><a class="brand" href="index.html" data-link="index.html"><img alt="" width="39" src="assets/icon-192.png">OnSite Pair</a><nav><a href="#tour"><span lang="en">App tour</span><span lang="ru">Обзор</span></a><a href="#uses"><span lang="en">Industries</span><span lang="ru">Сферы</span></a><a href="#maker"><span lang="en">Photo tool</span><span lang="ru">Фото 4:5</span></a><a href="#checklists"><span lang="en">PDF checklists</span><span lang="ru">PDF-бланки</span></a><a href="#pricing"><span lang="en">Pricing</span><span lang="ru">Тарифы</span></a><a href="#faq"><span lang="en">FAQ</span><span lang="ru">Вопросы</span></a></nav><div class="seg"><button data-lang="en">EN</button><button data-lang="ru">RU</button></div></header>
+<body data-en="OnSite Pair · Offline before & after reports" data-ru="OnSite Pair · Акты до и после офлайн"><header><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><a class="brand" href="index.html" data-link="index.html"><img alt="" width="39" src="assets/icon-192.png">OnSite Pair</a><a class="cl-hub-pill" href="https://blackpirat888.github.io/" target="_blank" rel="noopener"><span class="cl-en">All Colibri Tools · 8 ↗</span><span class="cl-ru">Все проекты · 8 ↗</span></a></div><nav><a href="#tour"><span lang="en">App tour</span><span lang="ru">Обзор</span></a><a href="#uses"><span lang="en">Industries</span><span lang="ru">Сферы</span></a><a href="#maker"><span lang="en">Photo tool</span><span lang="ru">Фото 4:5</span></a><a href="#checklists"><span lang="en">PDF checklists</span><span lang="ru">PDF-бланки</span></a><a href="#pricing"><span lang="en">Pricing</span><span lang="ru">Тарифы</span></a><a href="#faq"><span lang="en">FAQ</span><span lang="ru">Вопросы</span></a></nav><div class="seg"><button data-lang="en">EN</button><button data-lang="ru">RU</button></div></header>
 <main><section class="grid hero"><div><div class="tag"><span lang="en">Offline job reports</span><span lang="ru">Акты без интернета</span></div>
 <h1><span lang="en">Show the work.<br><em>Get it signed.</em></span><span lang="ru">Покажите результат.<br><em>Подпишите акт.</em></span></h1>
 <p class="lead"><span lang="en">Match before and after photos, agree on extra work and hand over a signed PDF. All on your phone.</span><span lang="ru">Снимите «до» и «после» с одного ракурса, согласуйте доплаты и передайте клиенту подписанный PDF. Всё на телефоне.</span></p>
@@ -97,7 +143,50 @@ html[lang=en] span[lang=ru],html[lang=ru] span[lang=en]{display:none}.four{grid-
 <td><span lang="en">Large multi-crew dispatch &amp; live office feed</span><span lang="ru">Крупные компании с живой диспетчерской</span></td>
 <td><span lang="en">Quick 3-zone check before installing the app</span><span lang="ru">Быстрый контроль 3 зон до установки приложения</span></td>
 </tr>
-</tbody></table></div></section><section><h2><span lang="en">When OnSite Pair isn’t a fit</span><span lang="ru">Когда приложение не подойдёт</span></h2><p><span lang="en">If your team needs a shared cloud dashboard, automatic backup or live dispatch, choose a connected service. Keep separate copies of important reports. A signature on screen does not verify identity or replace a qualified electronic signature.</span><span lang="ru">Если команде нужны общая облачная база, автоматические резервные копии или диспетчеризация в реальном времени, понадобится другой сервис. Сохраняйте важные акты отдельно. Подпись на экране не подтверждает личность и не заменяет квалифицированную электронную подпись.</span></p></section><section id="faq"><h2><span lang="en">Common questions</span><span lang="ru">Частые вопросы</span></h2><details><summary><span lang="en">Can I work without a signal?</span><span lang="ru">Можно работать без связи?</span></summary><p><span lang="en">Yes. Capture, approval on the device and PDF creation work offline. Store purchases and sending messages require a connection.</span><span lang="ru">Да. Съёмка, подпись на устройстве и создание PDF работают офлайн. Для покупок в магазине и отправки сообщений нужна сеть.</span></p></details><details><summary><span lang="en">Will switching languages change an issued PDF?</span><span lang="ru">Изменится ли PDF при смене языка?</span></summary><p><span lang="en">No. Switching EN ↔ RU leaves the issued bytes and their SHA-256 unchanged. Compare with a separately saved hash to check the file.</span><span lang="ru">Нет. При смене EN ↔ RU выпущенный файл и его SHA-256 остаются прежними. Чтобы проверить файл, сравните хеш с сохранённым отдельно.</span></p></details><details><summary><span lang="en">Can I skip the signature?</span><span lang="ru">Можно без подписи?</span></summary><p><span lang="en">Yes. The report shows an unsigned status. A photo report can also omit prices.</span><span lang="ru">Да. В отчёте будет отметка об отсутствии подписи. Можно также сделать фотоотчёт без цен.</span></p></details><details><summary><span lang="en">Can I post the 4:5 image?</span><span lang="ru">Можно публиковать фото 4:5?</span></summary><p><span lang="en">Get permission first. The export skips job fields and GPS, but details visible in the photo remain. Review both frames.</span><span lang="ru">Сначала получите разрешение. В карточку не входят поля заказа и GPS, но детали в самом кадре остаются. Проверьте обе фотографии.</span></p></details><details><summary><span lang="en">Does restoring Pro recover my files?</span><span lang="ru">Восстановление Pro вернёт файлы?</span></summary><p><span lang="en">No. Store restoration covers the purchase only. Export reports before deleting the app or changing phones.</span><span lang="ru">Нет. Магазин восстанавливает только покупку. Экспортируйте акты перед удалением приложения или сменой телефона.</span></p></details></section></main><footer><a href="https://blackpirat888.github.io/">© Colibri Labs</a><a class="" data-link="legal/index.html" data-hash="privacy" href="legal/index.html#privacy"><span lang="en">Privacy</span><span lang="ru">Конфиденциальность</span></a><a class="" data-link="legal/index.html" data-hash="terms" href="legal/index.html#terms"><span lang="en">Terms</span><span lang="ru">Условия</span></a><a href="mailto:blackpirat888@gmail.com">blackpirat888@gmail.com</a></footer>
+</tbody></table></div></section><section><h2><span lang="en">When OnSite Pair isn’t a fit</span><span lang="ru">Когда приложение не подойдёт</span></h2><p><span lang="en">If your team needs a shared cloud dashboard, automatic backup or live dispatch, choose a connected service. Keep separate copies of important reports. A signature on screen does not verify identity or replace a qualified electronic signature.</span><span lang="ru">Если команде нужны общая облачная база, автоматические резервные копии или диспетчеризация в реальном времени, понадобится другой сервис. Сохраняйте важные акты отдельно. Подпись на экране не подтверждает личность и не заменяет квалифицированную электронную подпись.</span></p></section><section id="faq"><h2><span lang="en">Common questions</span><span lang="ru">Частые вопросы</span></h2><details><summary><span lang="en">Can I work without a signal?</span><span lang="ru">Можно работать без связи?</span></summary><p><span lang="en">Yes. Capture, approval on the device and PDF creation work offline. Store purchases and sending messages require a connection.</span><span lang="ru">Да. Съёмка, подпись на устройстве и создание PDF работают офлайн. Для покупок в магазине и отправки сообщений нужна сеть.</span></p></details><details><summary><span lang="en">Will switching languages change an issued PDF?</span><span lang="ru">Изменится ли PDF при смене языка?</span></summary><p><span lang="en">No. Switching EN ↔ RU leaves the issued bytes and their SHA-256 unchanged. Compare with a separately saved hash to check the file.</span><span lang="ru">Нет. При смене EN ↔ RU выпущенный файл и его SHA-256 остаются прежними. Чтобы проверить файл, сравните хеш с сохранённым отдельно.</span></p></details><details><summary><span lang="en">Can I skip the signature?</span><span lang="ru">Можно без подписи?</span></summary><p><span lang="en">Yes. The report shows an unsigned status. A photo report can also omit prices.</span><span lang="ru">Да. В отчёте будет отметка об отсутствии подписи. Можно также сделать фотоотчёт без цен.</span></p></details><details><summary><span lang="en">Can I post the 4:5 image?</span><span lang="ru">Можно публиковать фото 4:5?</span></summary><p><span lang="en">Get permission first. The export skips job fields and GPS, but details visible in the photo remain. Review both frames.</span><span lang="ru">Сначала получите разрешение. В карточку не входят поля заказа и GPS, но детали в самом кадре остаются. Проверьте обе фотографии.</span></p></details><details><summary><span lang="en">Does restoring Pro recover my files?</span><span lang="ru">Восстановление Pro вернёт файлы?</span></summary><p><span lang="en">No. Store restoration covers the purchase only. Export reports before deleting the app or changing phones.</span><span lang="ru">Нет. Магазин восстанавливает только покупку. Экспортируйте акты перед удалением приложения или сменой телефона.</span></p></details></section><aside class="cl-eco" aria-label="Colibri Labs Ecosystem">
+  <div class="cl-eco-top">
+    <div>
+      <span class="cl-eco-kicker">
+        <span class="cl-en">COLIBRI LABS · 100% OFFLINE-FIRST ECOSYSTEM</span>
+        <span class="cl-ru">COLIBRI LABS · ЭКОСИСТЕМА АВТОНОМНЫХ УТИЛИТ</span>
+      </span>
+      <h2 class="cl-eco-title">
+        <span class="cl-en">Explore Other Privacy-First Tools by Colibri Labs</span>
+        <span class="cl-ru">Другие офлайн-инструменты студии Colibri Labs</span>
+      </h2>
+    </div>
+    <a class="cl-eco-cta" href="https://blackpirat888.github.io/" target="_blank" rel="noopener">
+      <span class="cl-en">All 8 Colibri Labs Projects →</span>
+      <span class="cl-ru">Все 8 проектов Colibri Labs →</span>
+    </a>
+  </div>
+  <div class="cl-eco-grid">
+    <a class="cl-eco-card" href="https://blackpirat888.github.io/StencilScale/" target="_blank" rel="noopener">
+      <div>
+        <strong>StencilScale 1:1</strong>
+        <span class="cl-en">True 1:1 stencils, 10s printer kx/ky calibration &amp; tiled PDF up to 6×6 sheets.</span>
+        <span class="cl-ru">Трафареты и лекала 1:1, калибровка принтера за 10 с и сшивка до 6×6 листов.</span>
+      </div>
+      <b class="cl-eco-tag"><span class="cl-en">Live on App Store ↗</span><span class="cl-ru">В App Store ↗</span></b>
+    </a>
+    <a class="cl-eco-card" href="https://blackpirat888.github.io/LotKit/" target="_blank" rel="noopener">
+      <div>
+        <strong>LotKit</strong>
+        <span class="cl-en">Offline batch photo white-background cutout, video diet &amp; A4 Direct Deal PDF.</span>
+        <span class="cl-ru">Пакетный вырез фона, сжатие видео, очистка GPS и PDF-бланк заказа офлайн.</span>
+      </div>
+      <b class="cl-eco-tag"><span class="cl-en">Seller Studio ↗</span><span class="cl-ru">Студия реселлера ↗</span></b>
+    </a>
+    <a class="cl-eco-card" href="https://blackpirat888.github.io/ProofRoster/" target="_blank" rel="noopener">
+      <div>
+        <strong>ProofRoster · Тираж v2.0</strong>
+        <span class="cl-en">Free roster preflight &amp; serverless #proof sign-off across 10 garment &amp; plaque templates.</span>
+        <span class="cl-ru">Бесплатная проверка списков и #-согласование для 10 видов формы, мерча и спецодежды.</span>
+      </div>
+      <b class="cl-eco-tag"><span class="cl-en">Free Web App ($0) ↗</span><span class="cl-ru">Веб-сервис ($0) ↗</span></b>
+    </a>
+  </div>
+</aside></main><footer><a href="https://blackpirat888.github.io/">© Colibri Labs</a><a class="" data-link="legal/index.html" data-hash="privacy" href="legal/index.html#privacy"><span lang="en">Privacy</span><span lang="ru">Конфиденциальность</span></a><a class="" data-link="legal/index.html" data-hash="terms" href="legal/index.html#terms"><span lang="en">Terms</span><span lang="ru">Условия</span></a><a href="mailto:blackpirat888@gmail.com">blackpirat888@gmail.com</a></footer>
 <script>function scene(broken){
  const c=document.createElement('canvas');c.width=1440;c.height=1120
  const g=c.getContext('2d')
