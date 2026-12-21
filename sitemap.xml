@@ -1,242 +1,218 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/" />
   </url>
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/ru/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/" />
   </url>
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/de/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/" />
   </url>
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/es/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/" />
   </url>
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/zh/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/" />
   </url>
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/ja/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/" />
   </url>
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/ko/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/" />
   </url>
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/before-after/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/before-after/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/before-after/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/before-after/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/before-after/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/before-after/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/before-after/" />
   </url>
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/ru/before-after/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/before-after/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/before-after/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/before-after/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/before-after/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/before-after/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/before-after/" />
   </url>
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/de/before-after/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/before-after/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/before-after/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/before-after/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/before-after/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/before-after/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/before-after/" />
   </url>
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/es/before-after/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/before-after/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/before-after/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/before-after/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/before-after/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/before-after/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/before-after/" />
   </url>
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/zh/before-after/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/before-after/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/before-after/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/before-after/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/before-after/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/before-after/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/before-after/" />
   </url>
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/ja/before-after/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/before-after/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/before-after/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/before-after/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/before-after/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/before-after/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/before-after/" />
   </url>
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/ko/before-after/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/before-after/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/before-after/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/before-after/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/before-after/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/before-after/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/before-after/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/before-after/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/before-after/" />
   </url>
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/get/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/get/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/get/?lang=ru"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/get/?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/get/?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/get/?lang=zh"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/get/?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/get/?lang=ko"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/get/"/>
   </url>
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/photo-checklist/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/photo-checklist/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/photo-checklist/?lang=ru"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/photo-checklist/?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/photo-checklist/?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/photo-checklist/?lang=zh"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/photo-checklist/?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/photo-checklist/?lang=ko"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/photo-checklist/"/>
   </url>
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/offline-job-sign-off/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/offline-job-sign-off/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/offline-job-sign-off/?lang=ru"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/offline-job-sign-off/?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/offline-job-sign-off/?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/offline-job-sign-off/?lang=zh"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/offline-job-sign-off/?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/offline-job-sign-off/?lang=ko"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/offline-job-sign-off/"/>
   </url>
   <url>
     <loc>https://blackpirat888.github.io/OnSitePair/legal/</loc>
