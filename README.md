@@ -16,6 +16,10 @@
   <a href="https://blackpirat888.github.io/OnSitePair/legal/"><img src="https://img.shields.io/badge/LEGAL-PRIVACY_%26_TERMS-243D33?style=for-the-badge&labelColor=111615" alt="Privacy Policy & Terms" /></a>
 </p>
 
+<p>
+  🌐 <b>Site &amp; 4:5 Tool in 7 Languages:</b> <a href="https://blackpirat888.github.io/OnSitePair/">English</a> · <a href="https://blackpirat888.github.io/OnSitePair/ru/">Русский</a> · <a href="https://blackpirat888.github.io/OnSitePair/de/">Deutsch</a> · <a href="https://blackpirat888.github.io/OnSitePair/es/">Español</a> · <a href="https://blackpirat888.github.io/OnSitePair/zh/">简体中文</a> · <a href="https://blackpirat888.github.io/OnSitePair/ja/">日本語</a> · <a href="https://blackpirat888.github.io/OnSitePair/ko/">한국어</a>
+</p>
+
 ---
 
 ### Ecosystem & Store Links
@@ -23,9 +27,9 @@
 | Product | Platform | Status | Direct Link |
 | :--- | :--- | :--- | :--- |
 | **OnSite Pair Mobile App** *(iOS & Android)* | iPhone, iPad & Android (`app.colibrilabs.onsitepair`) | 🟡 **iOS In Review · Android Closed Beta** | [Release Status (`/OnSitePair/get/`)](https://blackpirat888.github.io/OnSitePair/get/) |
-| **Zero-EXIF `4:5` Before/After Combiner** | Desktop & Mobile Browser (`EN` / `RU`) | 🟢 **Live (`$0` Free)** | [https://blackpirat888.github.io/OnSitePair/before-after/](https://blackpirat888.github.io/OnSitePair/before-after/) |
-| **8 Printable Field Photo Checklists** | Browser & Printable A4/Letter (`EN`/`RU`/`DE`/`ES`) | 🟢 **Live (`$0` Free)** | [https://blackpirat888.github.io/OnSitePair/photo-checklist/](https://blackpirat888.github.io/OnSitePair/photo-checklist/) |
-| **Offline Job Sign-Off Guide** | Field Workflow Reference (`EN` / `RU`) | 🟢 **Live (`$0` Free)** | [https://blackpirat888.github.io/OnSitePair/offline-job-sign-off/](https://blackpirat888.github.io/OnSitePair/offline-job-sign-off/) |
+| **Zero-EXIF `4:5` Before/After Combiner** | Desktop & Mobile Browser (`7` UI Languages) | 🟢 **Live (`$0` Free)** | [EN](https://blackpirat888.github.io/OnSitePair/before-after/) · [RU](https://blackpirat888.github.io/OnSitePair/ru/before-after/) · [DE](https://blackpirat888.github.io/OnSitePair/de/before-after/) · [ES](https://blackpirat888.github.io/OnSitePair/es/before-after/) · [中文](https://blackpirat888.github.io/OnSitePair/zh/before-after/) · [日本語](https://blackpirat888.github.io/OnSitePair/ja/before-after/) · [한국어](https://blackpirat888.github.io/OnSitePair/ko/before-after/) |
+| **14 Printable Field Photo Checklists** | Browser & Printable A4/Letter (`EN`/`RU`/`DE`/`ES`/`ZH`/`JA`/`KO`) | 🟢 **Live (`$0` Free)** | [https://blackpirat888.github.io/OnSitePair/photo-checklist/](https://blackpirat888.github.io/OnSitePair/photo-checklist/) |
+| **Offline Job Sign-Off Guide** | Field Workflow Reference (`7` UI Languages) | 🟢 **Live (`$0` Free)** | [https://blackpirat888.github.io/OnSitePair/offline-job-sign-off/](https://blackpirat888.github.io/OnSitePair/offline-job-sign-off/) |
 | **Official Legal Page** | Privacy Policy & Terms (`EN` / `RU`) | 🟢 **Live** | [https://blackpirat888.github.io/OnSitePair/legal/](https://blackpirat888.github.io/OnSitePair/legal/) |
 
 ---

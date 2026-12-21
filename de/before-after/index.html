@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kostenloser 4:5 Vorher/Nachher-JPEG-Generator (Ohne EXIF/GPS) · OnSite Pair</title>
+<meta name="description" content="Kombinieren Sie zwei Vorher/Nachher-Fotos lokal im Browser zu einer 1080×1350 4:5-JPEG-Karte — ohne Server-Upload und garantiert ohne EXIF/GPS-Daten.">
+<link rel="canonical" href="https://blackpirat888.github.io/OnSitePair/de/before-after/">
+<link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/OnSitePair/before-after/">
+<link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/OnSitePair/ru/before-after/">
+<link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/OnSitePair/de/before-after/">
+<link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/OnSitePair/es/before-after/">
+<link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/OnSitePair/zh/before-after/">
+<link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/OnSitePair/ja/before-after/">
+<link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/OnSitePair/ko/before-after/">
+<link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/OnSitePair/before-after/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Colibri Labs">
+<meta property="og:title" content="Kostenloser 4:5 Vorher/Nachher-JPEG-Generator (Ohne EXIF/GPS) · OnSite Pair">
+<meta property="og:description" content="Kombinieren Sie zwei Vorher/Nachher-Fotos lokal im Browser zu einer 1080×1350 4:5-JPEG-Karte — ohne Server-Upload und garantiert ohne EXIF/GPS-Daten.">
+<meta property="og:url" content="https://blackpirat888.github.io/OnSitePair/de/before-after/">
+<meta property="og:image" content="https://blackpirat888.github.io/OnSitePair/assets/og-cover.png">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/icon-192.png">
+<style>*{box-sizing:border-box}html{color-scheme:dark;scroll-padding-top:30px}body{margin:0;background:#090A0D;color:#f7f6f1;font:16px/1.55 system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans","Malgun Gothic","Noto Sans CJK SC","Noto Sans CJK JP","Noto Sans CJK KR",sans-serif;--gold:#e5c158;--line:#2a3039;--green:#10b981}main,header,footer{width:min(1180px,92%);margin:auto}header,nav,footer,.row,.brand,.seg{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header,footer{justify-content:space-between;padding:20px 0;border-bottom:1px solid var(--line)}.brand{font-size:20px;font-weight:750;letter-spacing:-.5px;gap:10px;color:white}.brand img{border-radius:10px}a{color:var(--gold);text-decoration:none}nav a,footer a{color:#c4cad3;font-size:14px}nav{gap:20px}a:hover{color:white}button,.btn,.upload{font:inherit;font-weight:650;font-size:15px;color:inherit;border:1px solid #39414b;background:#13171f;padding:12px 18px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;gap:10px}button:hover,.btn:hover,.upload:hover{border-color:var(--gold)}.primary,.primary:hover{background:var(--gold);color:#14120c;border-color:transparent}
+.seg{gap:2px;background:#13171f;border:1px solid var(--line);border-radius:999px;padding:3px;flex-wrap:wrap;width:fit-content}
+.seg button,.seg a{background:none;border:0;border-radius:999px;color:#acb4c1;padding:6px 10px;font-size:13px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;line-height:1.2}
+.seg button:hover,.seg a:hover{color:#fff}
+.seg [aria-pressed=true],.seg [aria-current=page]{background:var(--gold);color:#14120c}
+section{padding:72px 0;border-bottom:1px solid var(--line)}.grid,.cards{display:grid;grid-template-columns:1fr 1fr;gap:5.5%;align-items:center}.cards{gap:16px;align-items:stretch}.three{grid-template-columns:repeat(3,1fr)}.four{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}h1,h2,h3,p{margin:0 0 18px}h1,h2,h3{line-height:1.12;letter-spacing:-.035em}h1{font-size:clamp(38px,4.6vw,68px)}h2{font-size:clamp(28px,3.3vw,48px);margin-bottom:28px}h3{font-size:21px}:root:is(:lang(zh),:lang(ja),:lang(ko)) :is(h1,h2,h3){letter-spacing:0;line-height:1.24}:root:lang(ko){word-break:keep-all}em{color:var(--gold);font-style:normal}p,li,small,footer{color:#b5bdc9}p{max-width:64ch}.lead{font-size:18.5px;margin:22px 0 30px}.tag{color:#71e3bf;letter-spacing:.12em;font-size:12px;font-weight:700;text-transform:uppercase;margin-bottom:16px}.tag:before{content:"";display:inline-block;background:var(--green);width:8px;height:8px;border-radius:50%;margin-right:10px}.hero{padding:62px 0;background:radial-gradient(ellipse at 78% 50%,#10332b66,transparent 58%)}.note{display:block;margin-top:15px;font-size:14px}
+.compare{position:relative;aspect-ratio:9/7;border-radius:24px;overflow:hidden;background:#13171f;isolation:isolate;--x:50%}canvas{width:100%;display:block}.compare>*{position:absolute;inset:0}.compare canvas+canvas,.compare img+img{clip-path:inset(0 calc(100% - var(--x)) 0 0)}.compare img{width:100%;height:100%;object-fit:cover;display:block}.compare input{opacity:0;width:100%;height:100%;cursor:ew-resize;margin:0;z-index:3}.compare:focus-within{outline:2px solid var(--gold)}.bar{left:var(--x);width:2px;background:white}.bar:after{content:"‹ ›";white-space:pre;position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);background:white;color:#101318;font:bold 26px/46px Arial;text-align:center;width:46px;border-radius:50%;box-shadow:0 3px 18px #0005}.compare b{inset:18px auto auto 18px;background:#090a0ddd;padding:6px 12px;border-radius:8px;font-size:12px;text-transform:uppercase;letter-spacing:1px}.compare b+b{left:auto;right:18px;color:#78efc0}
+.card,.stage{background:#13171f;border:1px solid var(--line);border-radius:20px;padding:24px}.card p:last-child{margin-bottom:0}.card strong{font-size:40px;letter-spacing:-1.5px;display:block;margin-bottom:14px}.pro{border-color:#846f33;background:linear-gradient(130deg,#252217,#13171f)}.stage{display:grid;place-items:center;background:radial-gradient(ellipse at top,#244940,#151b23 80%)}.phone{width:min(100%,286px);min-height:478px;background:#F5F7FA;color:#141821;border:7px solid #2d333d;box-shadow:0 24px 42px #0007,inset 0 0 0 1px #ffffff;border-radius:38px;padding:22px 16px;font-size:13px;font-weight:500}.phone:before{content:"";display:block;margin:-10px auto 18px;background:#141821;width:76px;height:18px;border-radius:20px}.phone small{color:#5A6475;font-weight:700;letter-spacing:.03em}.phone h3{color:#0F131A}.phone div{padding:13px 14px;background:#FFFFFF;border:1px solid #DDE3EE;box-shadow:0 2px 6px rgba(15,23,42,.05);border-radius:12px;margin:11px 0;color:#1E2430}.phone img{width:100%;border-radius:12px;border:1px solid #DDE3EE}.phone b{color:#047857}.phone em{color:#B45309;font-weight:700}
+.step{width:100%;text-align:left;display:block;background:none;margin:9px 0;border-color:var(--line);font-size:17.5px}.step[aria-pressed=true]{border-color:#b39a50;background:#201e17}.step .copy{font-weight:400;font-size:14.8px;margin:10px 0 2px;color:#cdd2d9;display:none}.step[aria-pressed=true] .copy{display:block}.preview{max-width:350px;width:100%;height:auto;margin:auto;border-radius:16px}.upload{position:relative;overflow:hidden;min-width:130px}.upload input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}.upload:focus-within{outline:2px solid white}.controls>*{margin-bottom:18px}details{border-top:1px solid var(--line);padding:18px 0}summary{cursor:pointer;font-weight:650;font-size:17.5px}details p{margin:13px 0 0}footer{padding:32px 0;font-size:14px}.compact{max-width:720px;overflow-wrap:anywhere}.compact .btn{width:100%;margin:7px 0}.muted{color:#acb4c1;background:#13171f;border-radius:12px;padding:16px;margin:8px 0;text-align:center}
+.pdf-btns{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}.pdf-btns .btn{flex:1;padding:9px 10px;font-size:13.5px;min-width:98px}.cmp-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:#13171f}.cmp{width:100%;border-collapse:collapse;font-size:14.5px;text-align:left}.cmp th,.cmp td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}.cmp tr:last-child td{border-bottom:0}.cmp th{color:white;font-weight:700;background:#171c26}.cmp td:nth-child(2),.cmp th:nth-child(2){color:#f7f6f1;background:#1a1d17}.fact-box{margin-top:20px;padding:14px 16px;border-left:3px solid var(--gold);background:#13171f;border-radius:0 12px 12px 0;font-size:14px;color:#cdd4df}
+.cl-hub-pill{display:inline-flex;align-items:center;gap:5px;padding:5px 12px;border-radius:999px;font-size:12.5px;font-weight:750;text-decoration:none!important;color:#f5c76b;background:rgba(245,199,107,.1);border:1px solid rgba(245,199,107,.34);white-space:nowrap}.cl-hub-pill:hover{background:rgba(245,199,107,.2);border-color:#f5c76b}
+.cl-eco{margin:28px 0 18px;padding:20px;border-radius:18px;background:linear-gradient(145deg,rgba(17,27,34,.95),rgba(10,16,20,.97));border:1px solid rgba(245,199,107,.28);color:#f4faf7;text-align:left}.cl-eco-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}.cl-eco-kicker{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#6ee7b7;display:block;margin-bottom:3px}.cl-eco-title{margin:0!important;font-size:18.5px!important;line-height:1.25!important;color:#fff!important}.cl-eco-cta{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:11px;font-size:13.5px;font-weight:750;text-decoration:none!important;color:#102124!important;background:linear-gradient(120deg,#fff3c4,#f5c76b 68%,#d4a13e);white-space:nowrap}.cl-eco-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}.cl-eco-card{display:flex;flex-direction:column;justify-content:space-between;padding:13px 14px;border-radius:13px;text-decoration:none!important;background:rgba(255,255,255,.035);border:1px solid rgba(110,231,183,.18);color:#f4faf7}.cl-eco-card:hover{border-color:#f5c76b}.cl-eco-card strong{font-size:14.5px;color:#f5c76b;display:block;margin-bottom:4px}.cl-eco-card span{font-size:12.8px;line-height:1.42;color:#bdd2cc}.cl-eco-tag{margin-top:9px;font-size:11.5px;font-weight:750;color:#6ee7b7;display:inline-block}
+@media(max-width:960px){nav.topnav{display:none}.grid,.three{grid-template-columns:1fr;gap:32px}section,.hero{padding:44px 0}.compare{max-width:620px;width:100%;margin:auto}}
+@media(max-width:720px){.cl-eco-grid,.cards{grid-template-columns:1fr}.seg a,.seg button{padding:5px 8px;font-size:12px}}
+.grid>*,.cards>*{min-width:0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "@id": "https://blackpirat888.github.io/OnSitePair/de/before-after/#software",
+  "name": "Kostenloser 4:5 Vorher/Nachher-JPEG-Generator (Ohne EXIF/GPS) · OnSite Pair",
+  "url": "https://blackpirat888.github.io/OnSitePair/de/before-after/",
+  "description": "Kombinieren Sie zwei Vorher/Nachher-Fotos lokal im Browser zu einer 1080×1350 4:5-JPEG-Karte — ohne Server-Upload und garantiert ohne EXIF/GPS-Daten.",
+  "applicationCategory": "MultimediaApplication",
+  "inLanguage": "de",
+  "operatingSystem": "Any",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Colibri Labs",
+    "url": "https://blackpirat888.github.io/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "name": "Free browser tool",
+    "price": "0",
+    "priceCurrency": "USD",
+    "url": "https://blackpirat888.github.io/OnSitePair/de/before-after/"
+  }
+}</script>
+</head>
+<body>
+<header>
+  <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+    <a class="brand" href="../index.html"><img alt="OnSite Pair" width="39" height="39" src="../../assets/icon-192.png">OnSite Pair</a>
+    <a class="cl-hub-pill" href="https://blackpirat888.github.io/de/">Alle Apps ↗</a>
+  </div>
+  <nav class="seg" aria-label="Language">
+    <a href="https://blackpirat888.github.io/OnSitePair/before-after/" data-lang="en" hreflang="en" lang="en">EN</a>
+    <a href="https://blackpirat888.github.io/OnSitePair/ru/before-after/" data-lang="ru" hreflang="ru" lang="ru">RU</a>
+    <a href="https://blackpirat888.github.io/OnSitePair/de/before-after/" data-lang="de" hreflang="de" lang="de" aria-current="page">DE</a>
+    <a href="https://blackpirat888.github.io/OnSitePair/es/before-after/" data-lang="es" hreflang="es" lang="es">ES</a>
+    <a href="https://blackpirat888.github.io/OnSitePair/zh/before-after/" data-lang="zh" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+    <a href="https://blackpirat888.github.io/OnSitePair/ja/before-after/" data-lang="ja" hreflang="ja" lang="ja">日本語</a>
+    <a href="https://blackpirat888.github.io/OnSitePair/ko/before-after/" data-lang="ko" hreflang="ko" lang="ko">한국어</a>
+  </nav>
+</header>
+<main>
+  <section class="grid" id="maker">
+    <div class="controls">
+      <div class="tag">Kostenloses Browser-Tool</div>
+      <h1>Zwei Fotos.<br>Eine 4:5-Karte.</h1>
+      <p>Zwei lokale Fotos wählen oder das Beispiel speichern. Alles wird lokal im Browser zugeschnitten — null Upload, null EXIF- oder GPS-Metadaten im neuen 1080×1350-JPEG. Vor dem Teilen Gesichter, Kennzeichen und Adressen prüfen.</p>
+      <div class="row">
+        <label class="upload"><span id="photo0"></span><input type="file" accept="image/*" id="file0"></label>
+        <label class="upload"><span id="photo1"></span><input type="file" accept="image/*" id="file1"></label>
+      </div>
+      <div class="seg">
+        <button type="button" data-mode="stack" aria-pressed="true">Übereinander</button>
+        <button type="button" data-mode="side" aria-pressed="false">Nebeneinander</button>
+      </div>
+      <div class="row">
+        <button type="button" id="save" class="primary">↓ JPEG speichern</button>
+        <button type="button" id="reset">Zurücksetzen</button>
+      </div>
+      <small>1080 × 1350 px · Kein Server-Upload</small>
+      <div role="status" id="status"></div>
+    </div>
+    <canvas class="preview" width="1080" height="1350" id="output" aria-label="JPEG 4:5"></canvas>
+  </section>
+</main>
+<footer>
+  <a href="https://blackpirat888.github.io/de/">© Colibri Labs · Alle Apps ↗</a>
+  <a href="../../legal/index.html?lang=de#privacy">Datenschutz</a>
+  <a href="../../legal/index.html?lang=de#terms">Nutzungsbedingungen</a>
+  <a href="mailto:blackpirat888@gmail.com">blackpirat888@gmail.com</a>
+</footer>
+<div style="text-align:center;padding:10px 16px 24px;font-size:13px;">
+  <a href="../../offline-job-sign-off/index.html?lang=de" style="color:inherit;opacity:0.82;">Leitfaden: Offline-Bauabnahme →</a>
+</div>
+<script>
+const L={"before": "VORHER", "after": "NACHHER", "ph_titles": ["Aufträge", "Kamera", "Abnahme", "Zusammenfassung"], "ph_job": "Displaytausch", "ph_pair": "Smartphone / Display", "ph_free": "2 von 2 gratis", "ph_new": "Neuer Auftrag", "ph_rep": "Folgebesuch", "ph_dmg": "Vorschaden vorhanden", "ph_pause": "Pausieren oder NACHHER aufnehmen", "ph_glass": "Schutzglas", "ph_pend": "Ausstehend", "ph_appr": "Freigegeben", "ph_pair_w": "Paar", "ph_acc": "Abgenommen", "err_read": "Foto konnte nicht gelesen werden. Bitte JPEG oder PNG wählen.", "err_exp": "Export fehlgeschlagen", "copied": "Link kopiert: ", "chk_url": "https://blackpirat888.github.io/OnSitePair/de/#checklists"};
+function scene(broken){
+ const c=document.createElement('canvas');c.width=1440;c.height=1120;
+ const g=c.getContext('2d');
+ let seed=127;
+ function rnd(){seed=(seed*16807)%2147483647;return seed/2147483647;}
+ function rect(x,y,w,h,r,col){g.beginPath();g.roundRect(x,y,w,h,r);g.fillStyle=col;g.fill();}
+ function grad(x,y,X,Y,...colors){let v=g.createLinearGradient(x,y,X,Y);colors.forEach((a,i)=>v.addColorStop(i/(colors.length-1),a));return v;}
+ rect(0,0,1440,1120,0,grad(0,0,1300,1120,'#E4E9F0','#CBD4E1','#9BA8BA'));
+ for(let i=0;i<27000;i++){g.fillStyle=i%2?'#ffffff10':'#00000026';g.fillRect(rnd()*1440,rnd()*1120,2,2);}
+ g.translate(720,560);g.rotate(-.51);
+ g.shadowColor='#000b';g.shadowOffsetY=50;g.shadowBlur=60;
+ rect(-312,-613,624,1240,90,'#07090a');g.shadowColor='transparent';
+ for(let i=14;i>=0;i--)rect(-313,-620+i,626,1240,92,grad(-313,0,313,0,'#838688','#f7efd8','#797467','#363737','#aaa594','#55534e'));
+ rect(-309,-617,618,1234,89,'#08090b');
+ rect(-315,-330,6,112,3,'#c5c2b8');rect(-315,-193,6,110,3,'#c5c2b8');
+ rect(-290,-598,580,1196,72,grad(0,-600,0,600,'#061320','#086260','#0ac9a3','#032631'));
+ g.clip();
+ for(let j=0;j<5;j++){
+  let y=-510+j*220;
+  g.beginPath();g.moveTo(-330,y+280);g.bezierCurveTo(-120,y-280,80,y+380,320,y-160);g.lineTo(320,700);g.lineTo(-330,700);g.closePath();
+  g.fillStyle=j===2?grad(-200,y,160,y+270,'#fff2b0','#efbe59','#b77625','#452506'):grad(0,y,130,y+320,'#9affe0','#11c5a0','#036968','#002430','#03151c');
+  g.shadowColor='#001013aa';g.shadowBlur=70;g.fill();g.shadowColor='transparent';
+  for(let k=0;k<85;k++){g.strokeStyle='#ffffff12';g.lineWidth=1;g.stroke();g.translate(0,2);}
+  g.translate(0,-170);
+ }
+ rect(-87,-574,174,46,24,'#040608');rect(43,-562,21,21,11,'#172032');
+ if(broken){
+  function crack(x,y,a,n,w){
+   g.beginPath();g.moveTo(x,y);
+   for(let i=0;i<n;i++){let d=rnd()*19+4,b=a+(rnd()-.5)*.82;x+=Math.cos(b)*d;y+=Math.sin(b)*d;g.lineTo(x,y);}
+   g.lineWidth=w;g.strokeStyle='#000b';g.stroke();g.translate(1,1);g.strokeStyle='#ecffffbb';g.lineWidth=w*.6;g.stroke();g.translate(-1,-1);
+   return [x,y];
+  }
+  for(let [x,y] of [[-184,-126],[190,392]]){
+   for(let i=0;i<44;i++){let a=rnd()*6.28;let [u,v]=crack(x,y,a,1+Math.floor(rnd()**3*32),rnd()*3+1);crack(u,v,a+.6,Math.floor(rnd()*9),1.4);}
+   for(let r=8;r<145;r+=rnd()*24+7)for(let i=0;i<15;i++){let a=rnd()*6.28;crack(x+r*Math.cos(a),y+r*Math.sin(a),a+1.8,1+Math.floor(rnd()*3),1.5);}
+  }
+ }
+ rect(-300,-600,600,1200,0,grad(-300,-500,300,500,'#ffffff30','#ffffff00','#0001'));
+ return c;
+}
+const el=id=>document.getElementById(id),all=s=>document.querySelectorAll(s);
+function on(node,type,fn){if(node)node.addEventListener(type,fn);}
+const demo=el('output')?[scene(true),scene(false)]:[];
+const photos=demo.slice(),versions=[0,0];
+let step=0,side=false;
+function cover(g,img,x,y,w,h){
+ let f=Math.max(w/img.width,h/img.height);
+ g.drawImage(img,(img.width-w/f)/2,(img.height-h/f)/2,w/f,h/f,x,y,w,h);
+}
+function renderPortfolioCanvas(){
+ const c=el('output');if(!c)return;
+ const g=c.getContext('2d');
+ g.fillStyle='#090a0d';g.fillRect(0,0,1080,1350);
+ photos.forEach((img,i)=>{
+  const x=side?543*i:0,y=side?0:678*i;
+  cover(g,img,x,y,side?537:1080,side?1350:672);
+  const label=i?L.after:L.before;
+  g.font='bold 32px system-ui, Arial, sans-serif';g.fillStyle='#090a0de6';g.fillRect(x+30,y+30,g.measureText(label).width+44,68);
+  g.fillStyle=i?'#80f5ca':'#fff';g.fillText(label,x+52,y+76);
+  const name=el('photo'+i);
+  if(name)name.textContent=(img===demo[i]?'+ ':'✓ ')+label;
+ });
+ all('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(side===(b.dataset.mode==='side'))));
+}
+function renderPhoneStep(){
+ const p=el('phone');if(!p)return;
+ const pic='<img alt="" src="'+demo[step===1?0:1].toDataURL('image/jpeg',.78)+'">';
+ const rows=[
+  '<b>'+L.ph_free+'</b><div>＋ '+L.ph_new+'</div>'+pic+'<div>'+L.ph_job+'<br>↻ '+L.ph_rep+'</div>',
+  L.ph_pair+'<div><b>1. '+L.before+'</b>　 2. '+L.after+'</div>'+pic+'<div>±2°　 ◉　35%<br>☑ '+L.ph_dmg+'</div>'+L.ph_pause,
+  '<b>K7F-01-v2</b><div>'+L.ph_job+'　120 USD<br>＋ '+L.ph_glass+'　15 USD<br><em>'+L.ph_pend+'</em></div>'+pic+'<div>'+L.ph_appr+'　<b>120 USD</b></div>',
+  'K7F-01-v2 · Alex<br>'+L.ph_pair+' · 1 '+L.ph_pair_w+'<div>'+L.ph_job+'<br>135 USD · <b>'+L.ph_acc+'</b><svg viewBox="0 0 180 45"><path d="M12 37Q62 -23 36 27T84 15Q65 43 115 22L161 13" fill="none" stroke="#141821" stroke-width="2.4"/></svg></div>'+pic+'<div>PDF　·　SHA-256　·　4:5</div>'
+ ];
+ p.innerHTML='<small>OnSite Pair　 /　 0'+(step+1)+'</small><h3 style="margin-top:14px">'+L.ph_titles[step]+'</h3>'+rows[step];
+ all('[data-step]').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===step)));
+}
+renderPortfolioCanvas();renderPhoneStep();
+on(el('slider'),'input',e=>el('compare')?.style.setProperty('--x',e.target.value+'%'));
+all('[data-step]').forEach((b,i)=>on(b,'click',()=>{step=i;renderPhoneStep();}));
+all('[data-mode]').forEach(b=>on(b,'click',()=>{side=b.dataset.mode==='side';renderPortfolioCanvas();}));
+function statusText(t){const s=el('status');if(s)s.textContent=t;}
+for(let i=0;i<2;i++)on(el('file'+i),'change',async e=>{
+ const f=e.target.files[0];if(!f)return;
+ e.target.value='';
+ const id=++versions[i],src=URL.createObjectURL(f);
+ try{
+  if(!/^image\/(jpeg|png|webp|avif|heic|heif|bmp|gif)$/i.test(f.type))throw Error();
+  let im=new Image();im.src=src;await im.decode();
+  if(id!==versions[i])return;
+  const temp=document.createElement('canvas'),scale=Math.min(1,4096/Math.max(im.naturalWidth,im.naturalHeight));
+  temp.width=Math.max(1,Math.round(im.naturalWidth*scale));temp.height=Math.max(1,Math.round(im.naturalHeight*scale));
+  const ctx=temp.getContext('2d');ctx.fillStyle='#13171f';ctx.fillRect(0,0,temp.width,temp.height);ctx.drawImage(im,0,0,temp.width,temp.height);
+  photos[i]=temp;renderPortfolioCanvas();statusText('');
+ }catch{statusText(L.err_read);}
+ finally{URL.revokeObjectURL(src);}
+});
+on(el('reset'),'click',()=>{for(let i=0;i<2;i++){versions[i]++;photos[i]=demo[i];}renderPortfolioCanvas();statusText('');});
+on(el('save'),'click',()=>el('output')?.toBlob(blob=>{
+ if(!blob){statusText(L.err_exp);return;}
+ let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='OnSite-Pair-1080x1350.jpg';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+},'image/jpeg',.94));
+on(el('shareChecklist'),'click',async()=>{
+ const u=L.chk_url,n=el('shareNote');
+ try{
+  if(navigator.share){await navigator.share({title:document.title,url:u});return;}
+  await navigator.clipboard.writeText(u);
+  if(n)n.textContent=L.copied+u;
+ }catch{if(n)n.textContent=u;}
+});
+</script>
+</body>
+</html>
