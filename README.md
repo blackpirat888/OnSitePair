@@ -10,7 +10,7 @@
 </p>
 
 <p>
-  <a href="https://blackpirat888.github.io/OnSitePair/"><img src="https://img.shields.io/badge/PROJECT_SITE-ONSITE_PAIR-E5C158?style=for-the-badge&labelColor=111615" alt="OnSite Pair Official Page" /></a>
+  <a href="https://blackpirat888.github.io/OnSitePair/"><img src="https://img.shields.io/badge/OFFICIAL_SITE-ONSITE_PAIR-E5C158?style=for-the-badge&labelColor=111615" alt="OnSite Pair Official Page" /></a>
   <a href="https://blackpirat888.github.io/OnSitePair/before-after/"><img src="https://img.shields.io/badge/BROWSER_TOOL-FREE_4:5_COMBINER_($0)-10B981?style=for-the-badge&labelColor=111615" alt="Free 4:5 Before/After Photo Tool" /></a>
   <a href="https://blackpirat888.github.io/OnSitePair/get/"><img src="https://img.shields.io/badge/APP_STORE_%26_PLAY-RELEASE_STATUS-52A89E?style=for-the-badge&labelColor=111615" alt="iOS & Android Release Status" /></a>
   <a href="https://blackpirat888.github.io/OnSitePair/legal/"><img src="https://img.shields.io/badge/LEGAL-PRIVACY_%26_TERMS-243D33?style=for-the-badge&labelColor=111615" alt="Privacy Policy & Terms" /></a>
